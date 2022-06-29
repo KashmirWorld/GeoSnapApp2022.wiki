@@ -1,5 +1,3 @@
-GeoSnapApp Overview
-
 ``Hello Maintainers!``
 
 This is where the documentation and contributation guidelines for the GeoSnapApp will be located.
