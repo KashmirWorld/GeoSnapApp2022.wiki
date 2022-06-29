@@ -1,4 +1,4 @@
-## GeoSnapApp Overview
+GeoSnapApp Overview
 
 ``Hello Maintainers!``
 
