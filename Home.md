@@ -2,7 +2,7 @@
 
 This is where the documentation and contributation guidelines for the GeoSnapApp will be located.
 
-## [Contributing](https://github.com/KashmirWorld/GeoSnapApp/wiki/Documentation-Overview)
+## [Contributing](https://github.com/KashmirWorld/GeoSnapApp/wiki/Contributing)
 
 In order to make sure that only well developed code is contributed, the project will use a code review system in order to quality check the code written as well as give tips to the developers. An overview of the contribution process and best practices is outlined in the [Contributing](https://github.com/KashmirWorld/GeoSnapApp/wiki/Documentation-Overview) page.
 
