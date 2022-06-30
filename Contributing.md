@@ -16,5 +16,13 @@ In order to do the set above goal, we need to restrict direct contributions to t
 7) Open up the github page and create a **Pull-Request** from your newly added branch, create a good Pull Request message and tag someone to come and take a look at it
 8) Wait for it either to get merged or for feedback
 
+## [Best Practices / Guideline](https://deepsource.io/blog/git-best-practices/)
+There are a lot of good practices used by real world developers in order to maintain an orderly programming environment. Please read these GitHub guidelines and try to follow them. 
+
+## Resources
+- [IntelliJ GitHub/Version-Control Overview](https://www.youtube.com/watch?v=MaQnpCaiop0)
+- [Overview of how github works (a lot of these can be done in IntelliJ](https://docs.github.com/en/get-started/quickstart/hello-world)
+- IMPORTANT! [Good Commit Messages](https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53)
+
 
 
