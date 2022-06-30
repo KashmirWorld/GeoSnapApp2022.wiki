@@ -31,11 +31,11 @@ The ```register``` method will register a new user with an Email and Password in
 *Data for Email-Password Registration*
 ```go
 type AccountRegisterationData struct {
-    email: string, \\Get's from UI
-    password: string, \\Get's from UI
+    email: string    \\Get's from UI
+    password: string \\Get's from UI
 }
 ```
-**Step #2: Member Registeration#**
+**Step #2: Member Registration#**
 
 <span style="color:blue">```Write```</span>
 
@@ -44,13 +44,13 @@ After the ```register``` method successfully registers a user into auth, it will
 *Data for Initial Member Object Creation*
 ```go
 type MemberCreation struct {
-    admin:    bool, \\INITIAL SET: False (idk what this field means yet)
-    email:    string, \\Get's from UI
-    fullName: string, \\From Registeration UI
-    job:      string, \\Get's from UI (JOB TITLE)
-    phone:    string, \\Get's from UI (Needs to be migrated to int)
-    profile:  string, \\INITIAL SET: "profile/kwflogo.jpg" (this is the user's profile picture, data is located within storage in firebase)
-    org:      string, \\INTIAL SET: Users Organization Directory (This is the basically Orginization/{organization uid})
+    admin:    bool   \\INITIAL SET: False (idk what this field means yet)
+    email:    string \\Get's from UI
+    fullName: string \\From Registration UI
+    job:      string \\Get's from UI (JOB TITLE)
+    phone:    string \\Get's from UI (Needs to be migrated to int)
+    profile:  string \\INITIAL SET: "profile/kwflogo.jpg" (this is the user's profile picture, data is located within storage in firebase)
+    org:      string \\INTIAL SET: Users Organization Directory (This is the basically Orginization/{organization uid})
 }
 ```
 
@@ -70,8 +70,8 @@ private void login(String email, String pass)
 *Data required for Logging In*
 ```go
 type AccountRegisterationData struct {
-    email: string, \\Get's from UI
-    password: string, \\Get's from UI
+    email: string    \\Get's from UI
+    password: string \\Get's from UI
 }
 ```
 
