@@ -1,9 +1,9 @@
 ## Why?
-This makes sure that the development process is structured and that helps improve the quality of the code written.
+This makes sure that the development process is structured and which helps improve the quality of the code written.
 
 ## How?
 
-In order to do the set above goal, we need to restrict direct contributions to the codebase. This means developers should not be pushing major or medium size code changes. It is ofcourse acceptable if a developer decides to manually push a small change such as renaming a button or variable. Otherwise, a developer should follow these set of instructions
+In order to do the set above goal, we need to restrict direct contributions to the codebase. This means developers should not be pushing major or medium size code changes. It is of course acceptable if a developer decides to manually push a small change such as renaming a button or variable. Otherwise, a developer should follow these set of instructions
 
 ### Steps
 
