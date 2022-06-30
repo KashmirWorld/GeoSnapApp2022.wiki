@@ -43,13 +43,15 @@ After the ```register``` method successfully registers a user into auth, it will
 
 *Data for Initial Member Object Creation*
 ```go
-admin:    bool \\INITIAL SET: False (idk what this field means yet)
-email:    string \\Get's from UI
-fullName: string \\From Registeration UI
-job:      string \\Get's from UI (JOB TITLE)
-phone:    string \\Get's from UI (Needs to be migrated to int)
-profile:  string \\INITIAL SET: "profile/kwflogo.jpg" (this is the user's profile picture, data is located within storage in firebase)
-org:      string \\INTIAL SET: Users Organization Directory (This is the basically Orginization/{organization uid})
+type MemberCreation struct {
+    admin:    bool \\INITIAL SET: False (idk what this field means yet)
+    email:    string \\Get's from UI
+    fullName: string \\From Registeration UI
+    job:      string \\Get's from UI (JOB TITLE)
+    phone:    string \\Get's from UI (Needs to be migrated to int)
+    profile:  string \\INITIAL SET: "profile/kwflogo.jpg" (this is the user's profile picture, data is located within storage     in firebase)
+    org:      string \\INTIAL SET: Users Organization Directory (This is the basically Orginization/{organization uid})
+}
 ```
 
 ---
@@ -67,9 +69,10 @@ private void login(String email, String pass)
 
 *Data required for Logging In*
 ```go
-email: string \\Get's from UI
-password: string \\Get's from UI
+type AccountRegisterationData struct {
+    email: string \\Get's from UI
+    password: string \\Get's from UI
+}
 ```
-
 
 
