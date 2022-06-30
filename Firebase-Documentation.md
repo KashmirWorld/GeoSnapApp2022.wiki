@@ -30,8 +30,10 @@ The ```register``` method will register a new user with an Email and Password in
 
 *Data for Email-Password Registration*
 ```go
-email: string \\Get's from UI
-password: string \\Get's from UI
+type AccountRegisterationData struct {
+    email: string \\Get's from UI
+    password: string \\Get's from UI
+}
 ```
 **Step #2: Member Registeration#**
 
