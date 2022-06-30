@@ -4,7 +4,7 @@ This is the documentation of how the app interacts with the firebase database fo
 
 ### This Will Include
 
-- User Auth
+- [User Auth](https://github.com/KashmirWorld/GeoSnapApp/wiki/Firebase-Documentation#user-auth)
 - Profiles
 
 ## User Auth
